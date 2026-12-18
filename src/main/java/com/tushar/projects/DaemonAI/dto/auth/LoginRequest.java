@@ -1,7 +1,9 @@
 package com.tushar.projects.DaemonAI.dto.auth;
 
+import jakarta.validation.constraints.*;
+
 public record LoginRequest(
-        String email,
-        String password
+        @Email @NotBlank String username,
+        @Size(min = 4, max = 50) String password
 ) {
 }

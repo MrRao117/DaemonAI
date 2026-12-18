@@ -1,3 +1,16 @@
 spring:
   application:
     name: DaemonAI
+
+  datasource:
+    username: postgres
+    password: Tushar@72003
+    url: jdbc:postgresql://localhost:5432/DaemonAI
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
